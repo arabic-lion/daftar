@@ -1,0 +1,157 @@
+{
+ "code": 24,
+ "version": "0.9.9",
+ "apk": "Daftar.apk",
+ "sha256": "aa127b149f56efddb5bd0429db1bf458d9dbe688ce3ab6c7f80039bdafbe292d",
+ "size": 18619011,
+ "releases": [
+  {
+   "code": 24,
+   "version": "0.9.9",
+   "date": "2026-12-16",
+   "ar": [
+    "شطب المهمة ما عاد يوقف القائمة: العنصر ينزل لمكانه بنعومة",
+    "الحركة كلها صارت على معيار واحد: تبدأ على طول، وتهدى بدون ما ترتد، ومدتها على قد الحركة (المفاتيح والخيارات صارت أسرع)",
+    "السحب للرجوع: لما تفلت، الصفحة تكمل بسرعة إصبعك بدل ما توقف لحظة"
+   ],
+   "en": [
+    "Ticking a task no longer freezes the list: the item slides smoothly into place",
+    "All motion now follows one standard: it starts right away, settles without bouncing, and takes as long as the move needs (switches and options are faster)",
+    "Swipe back: when you let go, the page carries on at your finger's speed instead of pausing"
+   ]
+  },
+  {
+   "code": 23,
+   "version": "0.9.8",
+   "date": "2026-12-15",
+   "ar": [
+    "الخط الأساسي صار خط جوالك، وأبجل باقي خيار في الإعدادات",
+    "لما ترجع من صفحة، الصفحة اللي تحتها تبقى على المكان اللي خليتها فيه بدل ما ترجع لأولها",
+    "تبديل الدرجة أو الوضع صار ينقلب كله مرة وحدة بنعومة، بدون ألوان تتأخر عن الباقي",
+    "شريط التبويبات تحت صار بلون الصفحة، والشريط اللي فوق مرفوع عنها. وفي الأسود الصافي الشريط اللي فوق فيه لون خفيف عشان يبان العمق",
+    "النوافذ والقوائم المنبثقة صارت بالطراز النجدي"
+   ],
+   "en": [
+    "The default font is now your phone's font; Abjel is still an option in settings",
+    "Going back from a page keeps the page below where you left it instead of jumping to its top",
+    "Switching tone or mode now changes everything smoothly at once, with no colors lagging behind",
+    "The bottom tab bar takes the page color and the top bar stays raised; in pure black the top bar is slightly tinted for depth",
+    "Dialogs and menus are now Najdi style"
+   ]
+  },
+  {
+   "code": 22,
+   "version": "0.9.7",
+   "date": "2026-12-10",
+   "ar": [
+    "أحداث رسول (الاقتصاد وأسهمك ومواعيد الأخبار والمناسبات) تطلع في صفحة التقويم لو رسول مثبت، وتضغطها تفتح في رسول. تقدر تطفيها من إعدادات التقويم",
+    "الضغط على موعد دفتر في ودجت تقويم رسول يفتحه هنا على يومه"
+   ],
+   "en": [
+    "RSSol's events (economy, your stocks, news dates and occasions) show on the calendar page when RSSol is installed, and tapping one opens it in RSSol. Turn them off in the calendar settings",
+    "Tapping a Daftar appointment in RSSol's calendar widget opens it here on its day"
+   ]
+  },
+  {
+   "code": 21,
+   "version": "0.9.6",
+   "date": "2026-12-09",
+   "ar": [
+    "المهمة تنزل على طول بعد الشطب بحركة أسرع وأنعم، والتراجع يرجّعها مكانها بنفس اللحظة",
+    "صوت القلم صار أقرب لقلم على ورق"
+   ],
+   "en": [
+    "A finished task now glides down right after the strike, and undo brings it back instantly",
+    "The pen sound now sounds more like a pen on paper"
+   ]
+  },
+  {
+   "code": 20,
+   "version": "0.9.5",
+   "date": "2026-12-09",
+   "ar": [
+    "إنهاء المهمة صار أنعم: القلم يشطبها قدامك مع صوت شطب خفيف، وبعدها تنزل لمكانها تحت بهدوء بدل ما تقفز",
+    "صوت القلم تقدر تطفيه من الإعدادات › الشكل، ويسكت لحاله لو الجوال صامت"
+   ],
+   "en": [
+    "Finishing a task feels smoother: a pen strikes it through with a soft sound, then it glides down instead of jumping",
+    "Turn the pen sound off in Settings › Look; it stays quiet when the phone is silent"
+   ]
+  },
+  {
+   "code": 19,
+   "version": "0.9.4",
+   "date": "2026-12-09",
+   "ar": [
+    "القوائم ما عاد تنط في آخر التمرير: لما توصل أول القائمة أو آخرها وهي ماشية كانت توقف لحظة وبعدين تنط وترجع. الحين ترتد مرة وحدة بنفس اللحظة"
+   ],
+   "en": [
+    "Lists no longer jump at the end of a scroll: reaching the top or bottom while moving used to stop for a moment, then jump and come back. Now they bounce once, right away"
+   ]
+  },
+  {
+   "code": 18,
+   "version": "0.9.3",
+   "date": "2026-12-09",
+   "ar": [
+    "التحديثات صارت توصلك من صفحة دفتر في GitHub: لما تنزل نسخة جديدة تطلع لك نافذة فيها الجديد وزر «حدّث الحين»، والتحديث التلقائي ينزّلها على الواي فاي ويركّبها لما ما تكون تستخدم التطبيق. التحكم فيها من الإعدادات › عن دفتر"
+   ],
+   "en": [
+    "Updates now come from Daftar's GitHub page: when a new version is out you get a sheet with what's new and an Update now button, and automatic updates download it on Wi-Fi and install it when you're not using the app. Control it in Settings › About Daftar"
+   ]
+  },
+  {
+   "code": 17,
+   "version": "0.9.2",
+   "date": "2026-12-08",
+   "ar": [
+    "النوافذ ما عاد تنط: لما يتسكر الكيبورد كانت النافذة تطيح تحت وترجع تطلع على مهل، ووقت الكتابة تتحرك. الحين تمشي مع الكيبورد بهدوء",
+    "زر الكتابة فوق زر التسجيل وعلى طرف الشاشة معه"
+   ],
+   "en": [
+    "Sheets no longer jump: when the keyboard closed, a sheet dropped down then slowly climbed back, and it moved while typing. Now it follows the keyboard smoothly",
+    "The write button sits above the record button, lined up with the screen edge"
+   ]
+  },
+  {
+   "code": 16,
+   "version": "0.9.1",
+   "date": "2026-12-08",
+   "ar": [
+    "زر الكتابة يتبع الصفحة: في المهام يضيف مهمة وفي المقاضي يضيف غرض على طول بدون ذكاء، وفي الملاحظات يكتب ملاحظة يرتبها الذكاء. ولكل صفحة شكل ولون للزر",
+    "الغرض فيه اسم وجهة اتصال مثل المهمة: «من عند أبو فهد» وتتصل عليه أو تراسله من نافذة الغرض",
+    "زر الإضافة في ويدجت القائمة يضيف مهمة أو غرض في القائمة الظاهرة"
+   ],
+   "en": [
+    "The write button follows the page: on Tasks it adds a task and on Shopping an item, straight away without AI; on Notes it writes a note the AI sorts. Each page has its own button look",
+    "Shopping items can have a name and a linked contact like tasks, so you can call or message them from the item",
+    "The add button on the list widget adds a task or item to the shown list"
+   ]
+  },
+  {
+   "code": 15,
+   "version": "0.9.0",
+   "date": "2026-12-04",
+   "ar": [
+    "قوائم للمقاضي مثل قوائم المهام: يومية، علي إكسبرس، صيانة البيت، السيارة… والترتيب يوزّع الأغراض عليها بنفسه",
+    "الكمية: «كيلوين طماط» يصير طماط وجنبه 2 كيلو. وتقدر تضيف غرض بيدك بكميته وملاحظة أو رابط",
+    "الغرض اللي موجود وما انشرى ما يتكرر، وتتحدث كميته بس",
+    "لكل قائمة مقاضي مفتاح تذكير، وإشعار المقاضي والطلعة من البيت مقسوم بأسماء القوائم",
+    "الملفات صارت مرتبة داخل مجلد دفتر: الملاحظات والمهام والمقاضي والأرشيف والصوتيات، وانتقلت ملفاتك القديمة لها",
+    "الويدجت: شريط تختار منه القائمة، وتخصيص (الأقسام، الشفافية، حجم الخط، التاريخ والكمية، زر الكتابة) من الضغطة المطوّلة أو الإعدادات › الويدجت",
+    "ألوان الويدجت تتبع طراز التطبيق ودرجته",
+    "إصلاح: زر الكتابة في الويدجت كان ينقص عند الزاوية"
+   ],
+   "en": [
+    "Shopping lists, like task lists: Daily, AliExpress, home repairs, the car… and sorting puts items in them by itself",
+    "Quantity: “two kilos of tomatoes” becomes tomatoes with 2 kg next to it. You can also add an item by hand with a quantity and a note or link",
+    "An item already on the list and not bought isn't added twice; only its quantity updates",
+    "Each shopping list has a reminder switch, and the shopping and leaving-home reminders are split by list",
+    "Files are now organized in the Daftar folder: notes, tasks, shopping, archive and recordings; your old files moved there",
+    "Widget: a bar to pick the list, and customization (sections, opacity, text size, date and quantity, write button) from a long-press or Settings › Widgets",
+    "Widget colors follow the app style and tone",
+    "Fix: the widget's write button was cut off at the corner"
+   ]
+  }
+ ]
+}
