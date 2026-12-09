@@ -1,0 +1,165 @@
+{
+ "code": 18,
+ "version": "0.9.3",
+ "apk": "Daftar.apk",
+ "sha256": "eead7eb60df7704779c91108f4410860a076af243bb2653b3c7ca6197c8c229a",
+ "size": 18579443,
+ "releases": [
+  {
+   "code": 18,
+   "version": "0.9.3",
+   "date": "2026-12-09",
+   "ar": [
+    "التحديثات صارت توصلك من صفحة دفتر في GitHub: لما تنزل نسخة جديدة تطلع لك نافذة فيها الجديد وزر «حدّث الحين»، والتحديث التلقائي ينزّلها على الواي فاي ويركّبها لما ما تكون تستخدم التطبيق. التحكم فيها من الإعدادات › عن دفتر"
+   ],
+   "en": [
+    "Updates now come from Daftar's GitHub page: when a new version is out you get a sheet with what's new and an Update now button, and automatic updates download it on Wi-Fi and install it when you're not using the app. Control it in Settings › About Daftar"
+   ]
+  },
+  {
+   "code": 17,
+   "version": "0.9.2",
+   "date": "2026-12-08",
+   "ar": [
+    "النوافذ ما عاد تنط: لما يتسكر الكيبورد كانت النافذة تطيح تحت وترجع تطلع على مهل، ووقت الكتابة تتحرك. الحين تمشي مع الكيبورد بهدوء",
+    "زر الكتابة فوق زر التسجيل وعلى طرف الشاشة معه"
+   ],
+   "en": [
+    "Sheets no longer jump: when the keyboard closed, a sheet dropped down then slowly climbed back, and it moved while typing. Now it follows the keyboard smoothly",
+    "The write button sits above the record button, lined up with the screen edge"
+   ]
+  },
+  {
+   "code": 16,
+   "version": "0.9.1",
+   "date": "2026-12-08",
+   "ar": [
+    "زر الكتابة يتبع الصفحة: في المهام يضيف مهمة وفي المقاضي يضيف غرض على طول بدون ذكاء، وفي الملاحظات يكتب ملاحظة يرتبها الذكاء. ولكل صفحة شكل ولون للزر",
+    "الغرض فيه اسم وجهة اتصال مثل المهمة: «من عند أبو فهد» وتتصل عليه أو تراسله من نافذة الغرض",
+    "زر الإضافة في ويدجت القائمة يضيف مهمة أو غرض في القائمة الظاهرة"
+   ],
+   "en": [
+    "The write button follows the page: on Tasks it adds a task and on Shopping an item, straight away without AI; on Notes it writes a note the AI sorts. Each page has its own button look",
+    "Shopping items can have a name and a linked contact like tasks, so you can call or message them from the item",
+    "The add button on the list widget adds a task or item to the shown list"
+   ]
+  },
+  {
+   "code": 15,
+   "version": "0.9.0",
+   "date": "2026-12-04",
+   "ar": [
+    "قوائم للمقاضي مثل قوائم المهام: يومية، علي إكسبرس، صيانة البيت، السيارة… والترتيب يوزّع الأغراض عليها بنفسه",
+    "الكمية: «كيلوين طماط» يصير طماط وجنبه 2 كيلو. وتقدر تضيف غرض بيدك بكميته وملاحظة أو رابط",
+    "الغرض اللي موجود وما انشرى ما يتكرر، وتتحدث كميته بس",
+    "لكل قائمة مقاضي مفتاح تذكير، وإشعار المقاضي والطلعة من البيت مقسوم بأسماء القوائم",
+    "الملفات صارت مرتبة داخل مجلد دفتر: الملاحظات والمهام والمقاضي والأرشيف والصوتيات، وانتقلت ملفاتك القديمة لها",
+    "الويدجت: شريط تختار منه القائمة، وتخصيص (الأقسام، الشفافية، حجم الخط، التاريخ والكمية، زر الكتابة) من الضغطة المطوّلة أو الإعدادات › الويدجت",
+    "ألوان الويدجت تتبع طراز التطبيق ودرجته",
+    "إصلاح: زر الكتابة في الويدجت كان ينقص عند الزاوية"
+   ],
+   "en": [
+    "Shopping lists, like task lists: Daily, AliExpress, home repairs, the car… and sorting puts items in them by itself",
+    "Quantity: “two kilos of tomatoes” becomes tomatoes with 2 kg next to it. You can also add an item by hand with a quantity and a note or link",
+    "An item already on the list and not bought isn't added twice; only its quantity updates",
+    "Each shopping list has a reminder switch, and the shopping and leaving-home reminders are split by list",
+    "Files are now organized in the Daftar folder: notes, tasks, shopping, archive and recordings; your old files moved there",
+    "Widget: a bar to pick the list, and customization (sections, opacity, text size, date and quantity, write button) from a long-press or Settings › Widgets",
+    "Widget colors follow the app style and tone",
+    "Fix: the widget's write button was cut off at the corner"
+   ]
+  },
+  {
+   "code": 14,
+   "version": "0.8.2",
+   "date": "2026-12-02",
+   "ar": [
+    "أيقونة التطبيق تتبع الطراز ودرجته (نجدي أو سدو)، وتتغير لما تطلع من التطبيق. تقدر تطفيها من الإعدادات › الشكل",
+    "تواصل معنا: أزرار للأخطاء والاقتراحات والمساعدة في صفحة «عن التطبيق»",
+    "إصلاح: صف القوائم في المهام كان يقفز بعد إضافة قائمة",
+    "إصلاح: شريط الأقسام أحياناً ما يتبع الصفحة بعد السحب",
+    "الحقول متعددة الأسطر صارت بدون حد، والمؤشر النجدي يظل ظاهر فوق الكيبورد",
+    "تنبيه: بعد هالتحديث ممكن ينشال اختصار دفتر من الشاشة الرئيسية مرة وحدة، رجّعه من قائمة التطبيقات"
+   ],
+   "en": [
+    "The app icon follows the style and tone (Najdi or Sadu) and changes when you leave the app. Turn it off in Settings › Look",
+    "Contact us: buttons for bugs, ideas and help in About",
+    "Fix: the lists row in Tasks jumped after adding a list",
+    "Fix: the tab bar sometimes didn't follow the page after a swipe",
+    "Multi-line fields have no line limit, and the Najdi caret stays visible above the keyboard",
+    "Note: after this update the Daftar shortcut on the home screen may be removed once; add it back from the app list"
+   ]
+  },
+  {
+   "code": 13,
+   "version": "0.8.1",
+   "date": "2026-12-02",
+   "ar": [
+    "رجع خيار «الجوال» في تحويل الكلام لنص: التعرف المدمج في الجوال بدون نت، لو خدمته تدعم العربي (الإعدادات › الترتيب)",
+    "إصلاح: حالة النموذج (جاهز أو ما نزل) كانت تطلع غلط أحياناً لما يتغير الاختيار"
+   ],
+   "en": [
+    "The “Phone” speech-to-text option is back: the phone's built-in offline recognition, if its service supports Arabic (Settings › Sorting)",
+    "Fix: a model's state (ready or not downloaded) sometimes showed wrong after changing the choice"
+   ]
+  },
+  {
+   "code": 12,
+   "version": "0.8.0",
+   "date": "2026-12-02",
+   "ar": [
+    "كل شي صار داخل الجوال: انشال الترتيب على الجهاز والربط فيه",
+    "النموذج Audar هو اللي يحوّل الكلام لنص. ملفات Whisper تنمسح من الجوال، وانشالت صفحة المقارنة",
+    "الملاحظات اللي كانت تنتظر الجهاز تترتب في الجوال لو النماذج نازلة"
+   ],
+   "en": [
+    "Everything now happens on the phone: sorting on the computer and pairing are gone",
+    "Audar turns speech into text. Whisper files are removed from the phone, and the comparison page is gone",
+    "Notes that were waiting for the computer are sorted on the phone if the models are downloaded"
+   ]
+  },
+  {
+   "code": 11,
+   "version": "0.7.3",
+   "date": "2026-12-02",
+   "ar": [
+    "الصوت الواطي يرتفع تلقائياً قبل التفريغ (الملف الأصلي ما يتغير)",
+    "خيار «الجوال» في نماذج تحويل الكلام: التعرف المدمج في الجوال بدون نت، لو خدمته تدعم العربي"
+   ],
+   "en": [
+    "Quiet recordings are raised automatically before transcription (the original file is unchanged)",
+    "“Phone” option for speech-to-text: the phone's built-in offline recognition, if its service supports Arabic"
+   ]
+  },
+  {
+   "code": 10,
+   "version": "0.7.2",
+   "date": "2026-12-02",
+   "ar": [
+    "نسخة من كل تسجيل تنحفظ في مجلد «الصوتيات» داخل مجلد دفتر، أو في مكان تختاره من الإعدادات › الملفات",
+    "«صوت التسجيل» في الإعدادات › التسجيل السريع: عادي، أو للكلام، أو بدون صدى",
+    "النموذج Audar ونموذج الترتيب يستعينون بأغراضك وأسماء الأشخاص عندك عشان يصححون الكلمة اللي تنسمع غلط"
+   ],
+   "en": [
+    "A copy of every recording is saved in “الصوتيات” inside the Daftar folder, or a folder you pick in Settings › Files",
+    "“Recording sound” in Settings › Quick record: normal, speech, or no echo",
+    "Audar and the sorting model use your shopping items and people's names to fix misheard words"
+   ]
+  },
+  {
+   "code": 9,
+   "version": "0.7.1",
+   "date": "2026-12-02",
+   "ar": [
+    "النموذج Audar صار أسرع بواجد: محوّل الصوت يتحول بالجوال لصيغة تناسب معالجه (بدون تنزيل جديد)، ونسخة خاصة للمعالجات الحديثة",
+    "«شارك الصوتية» في الضغط المطوّل على الملاحظة: ترسل ملف التسجيل لأي تطبيق",
+    "صفحة المقارنة تعرض تفاصيل وقت Audar"
+   ],
+   "en": [
+    "Audar is much faster: its audio encoder is converted on the phone to a format the processor handles well (no new download), plus a build for newer processors",
+    "“Share the recording” in a note's long-press menu sends the audio file to any app",
+    "The compare page shows Audar's timing details"
+   ]
+  }
+ ]
+}
