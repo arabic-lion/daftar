@@ -1,0 +1,205 @@
+{
+ "code": 31,
+ "version": "0.14.2",
+ "apk": "Daftar.apk",
+ "sha256": "795886a9d6d382e7237eaa03973d098c10d8ec627680aecc09c2b9e34209134e",
+ "size": 18801478,
+ "releases": [
+  {
+   "code": 31,
+   "version": "0.14.2",
+   "date": "2026-12-28",
+   "ar": [
+    "المهام الروتينية اليومية ما عادت تطلع في التقويم",
+    "تذكير المهام الروتينية يتجدد كل يوم حتى لو ما فتحت التطبيق",
+    "الموعد اللي فات يروح للأرشيف لحاله بعد يومه، ويظل في يومه بالتقويم",
+    "نفس الغرض في قائمتين (مثل فلتر زيت في المقاضي اليومية وصيانة السيارة) صار كل واحد في قائمته",
+    "لو رجّعت دفتر من المجلد في جوال جديد، المهام المنجزة تظل منجزة"
+   ],
+   "en": [
+    "Daily routine tasks no longer show in the calendar",
+    "Routine reminders renew every day even if you don't open the app",
+    "A past event moves to the archive by itself after its day, and stays on its day in the calendar",
+    "The same item in two shopping lists (like an oil filter in daily shopping and car maintenance) now stays in each list",
+    "When you restore Daftar from its folder on a new phone, finished tasks stay finished"
+   ]
+  },
+  {
+   "code": 30,
+   "version": "0.14.1",
+   "date": "2026-12-28",
+   "ar": [
+    "زر الكتابة صار قلم: تختار من فوق وين يروح الكلام، مهمة أو مقاضي أو المدونة، والذكاء صار خيار لو تبيه يرتبها",
+    "كل خيار تطلع تفاصيله تحت النص: المهمة قائمتها ويومها ووقتها وتذكيرها وتكرارها، والمقاضي قائمتها وكميتها",
+    "المقاضي بأكثر من سطر: كل سطر ينحفظ غرض لحاله"
+   ],
+   "en": [
+    "The write button is now a pen: pick at the top where it goes, a task, shopping or the journal. AI sorting is an option if you want it",
+    "Each choice shows its details under the text: a task's list, day, time, reminder and repeat, and shopping's list and quantity",
+    "Shopping with several lines: each line is saved as its own item"
+   ]
+  },
+  {
+   "code": 29,
+   "version": "0.14.0",
+   "date": "2026-12-28",
+   "ar": [
+    "المهام اليومية (كل يوم، أو 5 أيام وأكثر في الأسبوع) ما عادت تتكرر في بكرة والأسبوع، فصفحة اليوم صارت أخف",
+    "الروتين اليومي صار في مجموعة تحت مهام اليوم، تبين لك كم باقي، وتفتحها أو تطويها بضغطة",
+    "في «الكل» بالقوائم، الروتين اليومي صار في مجموعة لحالها آخر الصفحة، وتقدر تشيله من «الكل» من الإعدادات ← القوائم",
+    "المهمة الشهرية تطلع أول قائمتها لما يقرب موعدها (يومين أو أقل)",
+    "الطراز النجدي: صفوف الإعدادات وخانة البحث من المكتبة، والضغط على صف المفتاح كله يقلبه"
+   ],
+   "en": [
+    "Daily tasks (every day, or 5+ days a week) no longer repeat under tomorrow and the week, so Today is lighter",
+    "Your daily routine now sits in a group under today's tasks, shows how many are left, and opens or folds with a tap",
+    "In «All» under Lists, your daily routine sits in its own group at the end, and you can take it out of «All» in Settings › Lists",
+    "A monthly task moves to the top of its list when it is 2 days away or less",
+    "Najdi style: settings rows and the search bar come from the library, and tapping anywhere on a switch row flips it"
+   ]
+  },
+  {
+   "code": 28,
+   "version": "0.13.0",
+   "date": "2026-12-18",
+   "ar": [
+    "تشفير المدونة (اختياري، من الإعدادات): السوالف وصوتها تنحفظ مشفرة في الجوال وفي المجلد، وما تنفتح إلا ببصمتك أو رمز قفل جوالك",
+    "رمز استرجاع تحفظه عندك، تفتح فيه المدونة في جوال جديد أو لو انمسح قفل الجوال",
+    "المدونة تنقفل لحالها لما تطلع من التطبيق، والشاشة ما تنصور وهي مفتوحة، والتنبيهات ما فيها شي من السوالف",
+    "التسجيل المخلوط يتشفر كامل، ومهامه تظل عادية في القوائم",
+    "نسخة احتياطية للمدونة بضغطة، وترجعها في أي جوال برمز الاسترجاع"
+   ],
+   "en": [
+    "Journal encryption (optional, in Settings): stories and their audio are stored encrypted on the phone and in the folder, and open only with your fingerprint or screen lock",
+    "A recovery code you keep, to open the journal on a new phone or after removing the screen lock",
+    "The journal locks when you leave the app, screenshots are blocked while it is open, and notifications show nothing from your stories",
+    "Mixed recordings are encrypted fully, while their tasks stay normal in the lists",
+    "One-tap journal backup, restorable on any phone with the recovery code"
+   ]
+  },
+  {
+   "code": 27,
+   "version": "0.12.0",
+   "date": "2026-12-18",
+   "ar": [
+    "المدونة: السوالف والأفكار واليوميات تنحفظ فيها مرتبة بالأيام، والمهام والمقاضي والمواعيد تروح للقوائم",
+    "التسجيل المخلوط ينقسم: السالفة للمدونة، واللي فيه من مهام ومقاضي ومواعيد للقوائم",
+    "البحث في المدونة، و«في مثل هذا اليوم» يذكّرك وش سجلت قبل شهر أو قبل سنة",
+    "صفحة لكل شخص: مهامه ومواعيده والسوالف اللي ذكرته، من زر «الأشخاص» فوق المدونة أو من اسمه",
+    "من الضغط المطوّل: المهمة أو الموعد ينتقل للمدونة، والسالفة تصير مهمة، والترتيب يتعلم منه"
+   ],
+   "en": [
+    "Journal: stories, ideas and diary entries are kept here by day, while tasks, shopping and events go to the lists",
+    "Mixed recordings are split: the story goes to the journal and the tasks, shopping and events go to the lists",
+    "Search the journal, and «On this day» shows what you recorded a month or a year ago",
+    "A page for each person: their tasks, events and the stories that mention them, from the People button or their name",
+    "From the long-press menu: move a task or event to the journal, or turn a story into a task, and sorting learns from it"
+   ]
+  },
+  {
+   "code": 26,
+   "version": "0.11.0",
+   "date": "2026-12-17",
+   "ar": [
+    "تبويبات جديدة: اليوم، والقوائم، والتقويم، والمدونة",
+    "صفحة «اليوم»: المتأخر فوق، وبعده مهام اليوم ومواعيده مرتبة على الوقت، وبعدها بكرة أو الأسبوع (تختار)، وملخص المقاضي، والمهام اللي بدون تاريخ",
+    "المهام والمقاضي صارت في تبويب «القوائم» وفوقها شريط يبدّل بينهم",
+    "البحث في كل شي: المهام والمقاضي والمواعيد، حتى المنجز، والملاحظات بنصها",
+    "المتأخر يطلع بلون أحمر",
+    "التأجيل: من الضغط المطوّل، لبكرة أو بعد 3 أيام أو الأسبوع الجاي أو يوم تختاره",
+    "الإعدادات والتسجيلات الأصلية صارت أزرار فوق",
+    "رسالة «تراجع» ما عادت تغطي زر التسجيل"
+   ],
+   "en": [
+    "New tabs: Today, Lists, Calendar and Journal",
+    "Today page: overdue first, then today's tasks and events by time, then tomorrow or the week (your choice), a shopping summary and tasks with no date",
+    "Tasks and shopping now share the Lists tab with a bar on top to switch",
+    "Search everything: tasks, shopping and events (done ones too) and notes with their text",
+    "Overdue items show in red",
+    "Postpone from the long-press menu: tomorrow, in 3 days, next week or a day you pick",
+    "Settings and the original recordings are now buttons at the top",
+    "The Undo message no longer covers the record button"
+   ]
+  },
+  {
+   "code": 25,
+   "version": "0.10.0",
+   "date": "2026-12-17",
+   "ar": [
+    "تعديل الملاحظة: العنوان والنص، وزر «رتّبها من جديد» يطلّع العناصر من النص بعد التعديل، واللي عدّلته أو أنجزته يظل",
+    "المهمة صار لها وقت، وتختار متى يذكرك (وقتها، أو قبلها بربع ساعة أو ساعة أو يوم، أو وقت تختاره)، وخانة للتفاصيل",
+    "المواعيد تنفتح وتتعدل، وتتعدل معها في تقويم الجوال",
+    "تحوّل المهمة لمقاضي والعكس، والنموذج يتعلم من كل تحويل",
+    "تضيف مهمة أو غرض لملاحظة بيدك لو النموذج نساه، وتحفظ الملاحظة المكتوبة بدون ترتيب",
+    "الحذف بعده «تراجع»، وشطب الروتينية بالغلط يتراجع، والمنجز يرجع من الأرشيف",
+    "حذف الملاحظة يشيل مواعيدها من تقويم الجوال",
+    "التذكيرات اللي فاتت والجوال طافي تطلع لما يشتغل",
+    "النوافذ تسأل قبل ما تضيّع اللي كتبته",
+    "تفريغ الصوت يوقف لو علق يكرر نفس الكلمة",
+    "النموذج Audar بدقة Q8 صار خيار: أدق بنقطتين وأكبر بقرابة 0.9 قيقا",
+    "خيار «ساعد في تحسين التفريغ» (مطفي): تصحيحاتك تنحفظ مع تسجيلاتها في مجلد دفتر عشان ندرب النموذج على صوتك"
+   ],
+   "en": [
+    "Edit a note's title and text; “Sort again” takes the items from the edited text, keeping the ones you edited or finished",
+    "Tasks now have a time, a reminder you choose (at the time, 15 min, 1 hour or 1 day before, or a time you pick), and a details field",
+    "Events open and can be edited, and the change follows in your phone calendar",
+    "Turn a task into shopping or the other way, and the model learns from each change",
+    "Add a task or item to a note by hand if the model missed it, and save a written note without sorting",
+    "Deleting now offers Undo, ticking a routine by mistake can be undone, and finished items can be restored from the archive",
+    "Deleting a note removes its events from your phone calendar",
+    "Reminders missed while the phone was off show up when it starts",
+    "Sheets ask before throwing away what you typed",
+    "Transcription stops if it gets stuck repeating the same word",
+    "Audar at Q8 precision is now an option: two points more accurate and about 0.9 GB bigger",
+    "“Help improve transcription” (off by default): your fixes are saved with their recordings in your Daftar folder so the model can be trained on your voice"
+   ]
+  },
+  {
+   "code": 24,
+   "version": "0.9.9",
+   "date": "2026-12-16",
+   "ar": [
+    "شطب المهمة ما عاد يوقف القائمة: العنصر ينزل لمكانه بنعومة",
+    "الحركة كلها صارت على معيار واحد: تبدأ على طول، وتهدى بدون ما ترتد، ومدتها على قد الحركة (المفاتيح والخيارات صارت أسرع)",
+    "السحب للرجوع: لما تفلت، الصفحة تكمل بسرعة إصبعك بدل ما توقف لحظة"
+   ],
+   "en": [
+    "Ticking a task no longer freezes the list: the item slides smoothly into place",
+    "All motion now follows one standard: it starts right away, settles without bouncing, and takes as long as the move needs (switches and options are faster)",
+    "Swipe back: when you let go, the page carries on at your finger's speed instead of pausing"
+   ]
+  },
+  {
+   "code": 23,
+   "version": "0.9.8",
+   "date": "2026-12-15",
+   "ar": [
+    "الخط الأساسي صار خط جوالك، وأبجل باقي خيار في الإعدادات",
+    "لما ترجع من صفحة، الصفحة اللي تحتها تبقى على المكان اللي خليتها فيه بدل ما ترجع لأولها",
+    "تبديل الدرجة أو الوضع صار ينقلب كله مرة وحدة بنعومة، بدون ألوان تتأخر عن الباقي",
+    "شريط التبويبات تحت صار بلون الصفحة، والشريط اللي فوق مرفوع عنها. وفي الأسود الصافي الشريط اللي فوق فيه لون خفيف عشان يبان العمق",
+    "النوافذ والقوائم المنبثقة صارت بالطراز النجدي"
+   ],
+   "en": [
+    "The default font is now your phone's font; Abjel is still an option in settings",
+    "Going back from a page keeps the page below where you left it instead of jumping to its top",
+    "Switching tone or mode now changes everything smoothly at once, with no colors lagging behind",
+    "The bottom tab bar takes the page color and the top bar stays raised; in pure black the top bar is slightly tinted for depth",
+    "Dialogs and menus are now Najdi style"
+   ]
+  },
+  {
+   "code": 22,
+   "version": "0.9.7",
+   "date": "2026-12-10",
+   "ar": [
+    "أحداث رسول (الاقتصاد وأسهمك ومواعيد الأخبار والمناسبات) تطلع في صفحة التقويم لو رسول مثبت، وتضغطها تفتح في رسول. تقدر تطفيها من إعدادات التقويم",
+    "الضغط على موعد دفتر في ودجت تقويم رسول يفتحه هنا على يومه"
+   ],
+   "en": [
+    "RSSol's events (economy, your stocks, news dates and occasions) show on the calendar page when RSSol is installed, and tapping one opens it in RSSol. Turn them off in the calendar settings",
+    "Tapping a Daftar appointment in RSSol's calendar widget opens it here on its day"
+   ]
+  }
+ ]
+}
